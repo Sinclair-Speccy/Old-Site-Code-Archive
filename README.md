@@ -1,4 +1,4 @@
-# 🗄️ Old Site Code (Archived)
+# Old Site Code (Archived)
 
 This repository contains the **legacy source code** for the old version of my personal hobbyist website.
 
