@@ -4,10 +4,6 @@ This repository contains the **legacy source code** for the old version of my pe
 
 It served its purpose well but over time the directory structure became increasingly messy, making maintenance and further development difficult. Rather than letting it disappear, I’ve archived the code here in case anyone wants to explore it, learn from it or reuse parts of it.
 
-## What’s Inside
-
-- Legacy website source files  
-
 ## License & Usage
 
 Feel free to:
